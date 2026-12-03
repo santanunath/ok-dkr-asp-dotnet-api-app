@@ -121,9 +121,11 @@ Click ‘save’
 A new record is created    
 ```
 
-now run the API application using Nginx ReverseProxy Server.
+Now run the API application 
 
 ```bash
+Using: Nginx rProxy Server
+
 Open browser and enter
 
 http://host-ip/api/products   
@@ -131,9 +133,11 @@ http://host-ip/api/products
      
 (or)   
      
-run the API application without using Nginx ReverseProxy Server.    
+Run the API application 
  
 ```bash
+Without Using: Nginx rProxy Server  
+
 Open browser and enter    
 
 http://host-ip:8090/api/products   
@@ -150,17 +154,17 @@ You can now test the API with the endpoints listed below:
 #### List of API endpoints:
     
 
-(Get all products)    
+GET all products:   
 ```bash
 GET http://host-ip/api/products
 ```
 
-(Get a product by ID)    
+GET a product by ID:   
 ```bash
 GET http://host-ip/api/products/1
 ```
 
-(Create a new product)     
+CREATE a new product:    
 ```bash
 POST http://host-ip/api/products    
  with JSON body    
@@ -171,7 +175,7 @@ POST http://host-ip/api/products
 “id” is automatically generated.    
 ```
 
-(Update an existing product)    
+UPDATE an existing product:    
 ```bash
 PUT http://host-ip/api/products/1    
  with JSON body     
@@ -182,7 +186,7 @@ PUT http://host-ip/api/products/1
     }     
 ```
 
-(Delete a product)    
+DELETE a product:    
 ```bash
 DELETE http://host-ip/api/products/1     
      
