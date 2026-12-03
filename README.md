@@ -32,7 +32,7 @@ properties (dir) /launchSettings.json
 Data (dir) user created    
 Controllers (dir) user created    
 Models (dir) user created   
-```bash
+```
 
 #### Clone this repo from GitHub.com
 
