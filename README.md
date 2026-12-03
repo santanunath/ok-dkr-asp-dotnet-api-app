@@ -151,13 +151,16 @@ You can now test the API with the endpoints listed below:
 #### List of API endpoints:
     
 ```bash
-
 (Get all products)    
 GET http://host-ip/api/products
-     
+```
+
+```bash
 (Get a product by ID)    
 GET http://host-ip/api/products/1
-      
+```
+
+```bash
 (Create a new product)     
 POST http://host-ip/api/products    
  with JSON body    
@@ -166,7 +169,9 @@ POST http://host-ip/api/products
        "price": "20"    
    }    
 “id” is automatically generated.    
-      
+```
+
+```bash
 (Update an existing product)    
 PUT http://host-ip/api/products/1    
  with JSON body     
@@ -175,7 +180,9 @@ PUT http://host-ip/api/products/1
        "name": "pepsi cola",     
        "price": "25"    
     }     
-       
+```
+
+```bash
 (Delete a product)    
 DELETE http://host-ip/api/products/1     
      
