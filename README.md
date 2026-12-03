@@ -31,9 +31,9 @@ obj (dir)
 Program.cs    
 properties (dir) /launchSettings.json   
      
-Data (dir) user created    
-Controllers (dir) user created    
-Models (dir) user created   
+Data (dir) - user created    
+Controllers (dir) - user created    
+Models (dir) - user created   
 ```
 
 #### Clone this repo from GitHub.com
@@ -73,22 +73,23 @@ Note: these details should match with
 the info in the file ‘docker-compose.yml’
 ```
 
-After login to Adminer tool, we will create below items,  
+After login to ADMINER tool, we will create below items,  
 
 ```bash
 Database: productdb  
 Table:  Products   
    
 Fields:   
+-------
 Id (int)  
 Name (string, varchar 50)  
 Price (decimal)  
 ```
 
-After u login using ‘adminer' tool,
-click on ‘create database’ 
-Database name: productdb
-Click on ‘save’ 
+Now click on ‘create database’  
+Database name: productdb  
+Click on ‘save’  
+   
 Now click on ‘create table’  
 
 ```bash
