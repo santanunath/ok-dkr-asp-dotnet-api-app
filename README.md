@@ -121,7 +121,6 @@ Click ‘save’
 A new record is created    
 ```
 
-----
 now run the API application using Nginx ReverseProxy Server.
 
 ```bash
@@ -150,18 +149,19 @@ You can now test the API with the endpoints listed below:
       
 #### List of API endpoints:
     
-```bash
+
 (Get all products)    
+```bash
 GET http://host-ip/api/products
 ```
 
-```bash
 (Get a product by ID)    
+```bash
 GET http://host-ip/api/products/1
 ```
 
-```bash
 (Create a new product)     
+```bash
 POST http://host-ip/api/products    
  with JSON body    
   {    
@@ -171,8 +171,8 @@ POST http://host-ip/api/products
 “id” is automatically generated.    
 ```
 
-```bash
 (Update an existing product)    
+```bash
 PUT http://host-ip/api/products/1    
  with JSON body     
     {     
@@ -182,8 +182,8 @@ PUT http://host-ip/api/products/1
     }     
 ```
 
-```bash
 (Delete a product)    
+```bash
 DELETE http://host-ip/api/products/1     
      
 ```
@@ -199,4 +199,3 @@ $ sudo rm -r directoryname
 
 ```
     
-----
