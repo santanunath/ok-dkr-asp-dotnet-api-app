@@ -1,4 +1,4 @@
-Tested: ok (in RPi3b+)
+Tested: ok (in Pi3b+)
 --
 
 this API Application name is 'MyApi'
@@ -49,9 +49,9 @@ $ sudo docker ps
 
 Run Adminer
 
+```bash
 Open browser and enter
 
-```bash
 http://host-ip:8080
 ```
 
