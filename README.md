@@ -123,8 +123,9 @@ A new record is created
 ----
 now run the API application using Nginx ReverseProxy Server.
 
-Open browser and enter
 ```bash
+Open browser and enter
+
 http://host-ip/api/products   
 ```
      
@@ -132,8 +133,9 @@ http://host-ip/api/products
      
 run the API application without using Nginx ReverseProxy Server.    
  
-Open browser and enter    
 ```bash
+Open browser and enter    
+
 http://host-ip:8090/api/products   
 ```
 
