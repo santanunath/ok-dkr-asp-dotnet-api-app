@@ -1,7 +1,7 @@
 Tested: ok (in Pi3b+)
 --
 
-this API Application name is 'MyApi'
+API Application name: 'MyApi'
 
 this application was created with below command.
 
@@ -14,10 +14,12 @@ Syntax:
 $ dotnet new template-name - n project-folder-name
 
 [-n or --name]
+
+Note: 
+for API application,
+the template-name is 'webapi'
 ```
 
-(for API application,template-name is 'webapi')
---
 API directory structure(auto generated)    
     
 ```bash
@@ -61,7 +63,7 @@ you will see the Adminer login screen..
 enter below details to login to MS SQL server..
     
 Adminer login:   
-
+-------------
 System: MS SQL  
 Server: ms-sql-server    
 Username: sa     
