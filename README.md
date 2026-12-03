@@ -20,6 +20,7 @@ $ dotnet new template-name - n project-folder-name
 --
 API directory structure(auto generated)    
     
+```bash
 appsettings.Development.json   
 appsettings.json   
 MyApi.csproj   
@@ -31,8 +32,7 @@ properties (dir) /launchSettings.json
 Data (dir) user created    
 Controllers (dir) user created    
 Models (dir) user created   
-    
---
+```bash
 
 #### Clone this repo from GitHub.com
 
@@ -47,7 +47,7 @@ $ sudo docker-compose up -d
 $ sudo docker ps
 ```
 
-run Adminer
+Run Adminer
 
 Open browser and enter
 
@@ -56,11 +56,12 @@ http://host-ip:8080
 ```
 
 you will see the Adminer login screen..
+
+```bash
 enter below details to login to MS SQL server..
     
 Adminer login:   
 
-```bssh
 System: MS SQL  
 Server: ms-sql-server    
 Username: sa     
@@ -87,10 +88,12 @@ click on ‘create database’
 Database name: productdb
 Click on ‘save’ 
 Now click on ‘create table’  
-Table name: Products  
-Enter below details.. 
-   
+
 ```bash
+Table name: Products  
+
+Enter below details.. 
+
 Column.name: Id   
 Type: int   
 Length:    
@@ -116,7 +119,7 @@ A new record is created
 ```
 
 ----
-now run the API application using Nginx Reverse Proxy Server.
+now run the API application using Nginx ReverseProxy Server.
 
 Open browser and enter
 ```bash
@@ -125,7 +128,7 @@ http://host-ip/api/products
      
 (or)   
      
-run the API application without using Nginx Reverse Proxy Server.    
+run the API application without using Nginx ReverseProxy Server.    
  
 Open browser and enter    
 ```bash
