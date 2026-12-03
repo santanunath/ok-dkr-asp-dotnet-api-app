@@ -40,7 +40,7 @@ Models (dir) user created
 $ git clone repo-url.git
 ```
 
-To run the application use
+Run the application
 
 ```bash
 $ sudo docker-compose up -d   
@@ -66,11 +66,11 @@ System: MS SQL
 Server: ms-sql-server    
 Username: sa     
 Password: ronit@1992   
+
+Note: these details should match with 
+the info in the file ‘docker-compose.yml’
 ```
 
-(Note: these details should match with 
-the info in the file ‘docker-compose.yml’)
---
 After login to Adminer tool, we will create below items,  
 
 ```bash
