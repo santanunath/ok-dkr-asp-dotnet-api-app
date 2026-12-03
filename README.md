@@ -49,7 +49,7 @@ $ sudo docker-compose up -d
 $ sudo docker ps
 ```
 
-Run Adminer
+Run ADMINER
 
 ```bash
 Open browser and enter
@@ -57,7 +57,7 @@ Open browser and enter
 http://host-ip:8080
 ```
 
-you will see the Adminer login screen..
+you will see the ADMINER login screen..
 
 ```bash
 enter below details to login to MS SQL server..
@@ -150,6 +150,8 @@ You can now test the API with the endpoints listed below:
       
 #### List of API endpoints:
     
+```bash
+
 (Get all products)    
 GET http://host-ip/api/products
      
@@ -177,8 +179,8 @@ PUT http://host-ip/api/products/1
 (Delete a product)    
 DELETE http://host-ip/api/products/1     
      
-    
-----
+```
+
 #### How to remove the application.   
 ```bssh
 $ sudo docker-compose down    
