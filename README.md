@@ -1,17 +1,20 @@
 Tested: ok (in RPi3b+)
 --
 
-this API Application name is MyApi
+this API Application name is 'MyApi'
 
 this application was created with below command.
 
-    
-> $ dotnet new webapi -n MyApi
+```bash
+$ dotnet new webapi -n MyApi
+```
 
 Syntax:    
-> $ dotnet new template-name - n project-folder-name
+```bash
+$ dotnet new template-name - n project-folder-name
 
 [-n or --name]
+```
 
 (for API application,template-name is 'webapi')
 --
@@ -32,32 +35,44 @@ Models (dir) user created
 --
 
 #### Clone this repo from GitHub.com
-> $ git clone repo-url.git
 
---
+```bash
+$ git clone repo-url.git
+```
 
 To run the application use
-> $ sudo docker-compose up -d   
+
+```bash
+$ sudo docker-compose up -d   
 $ sudo docker ps
+```
 
 run Adminer
 
 Open browser and enter
-http://192.168.0.102:8080
+
+```bash
+http://host-ip:8080
+```
 
 you will see the Adminer login screen..
 enter below details to login to MS SQL server..
     
 Adminer login:   
-> System: MS SQL  
+
+```bssh
+System: MS SQL  
 Server: ms-sql-server    
 Username: sa     
 Password: ronit@1992   
-  
+```
+
 (Note: these details should match with 
 the info in the file ‘docker-compose.yml’)
 --
 After login to Adminer tool, we will create below items,  
+
+```bash
 Database: productdb  
 Table:  Products   
    
@@ -65,7 +80,8 @@ Fields:
 Id (int)  
 Name (string, varchar 50)  
 Price (decimal)  
-  
+```
+
 After u login using ‘adminer' tool,
 click on ‘create database’ 
 Database name: productdb
@@ -74,6 +90,7 @@ Now click on ‘create table’
 Table name: Products  
 Enter below details.. 
    
+```bash
 Column.name: Id   
 Type: int   
 Length:    
@@ -85,30 +102,35 @@ Length: 50
 Column.name: Price     
 Type: decimal     
 Length:     
+```
 
 Click on ‘save’ button beside the table name. 
 Now click on ‘new item’ to create a new record    
+
+```bash
 Id: 1    
 Name: coca cola    
 Price: 20    
 Click ‘save’   
 A new record is created    
-----
+```
 
 ----
 now run the API application using Nginx Reverse Proxy Server.
 
-> Open browser and enter
-http://192.168.0.102/api/products   
-     
+Open browser and enter
+```bash
+http://host-ip/api/products   
+```
      
 (or)   
      
-run the API application without using Nginx Reverse Proxy Server.     
-> Open browser and enter    
-http://192.168.0.102:8090/api/products   
-     
-
+run the API application without using Nginx Reverse Proxy Server.    
+ 
+Open browser and enter    
+```bash
+http://host-ip:8090/api/products   
+```
 
 ----
 
@@ -118,19 +140,16 @@ You can now test the API with the endpoints listed below:
 (Note: For testing, U can use API testing tool ‘postman’)    
        
       
-Replace my host-computer ip.address ‘192.168.0.102’ with your host-computer ip.address
-       
-       
 #### List of API endpoints:
     
 (Get all products)    
-GET http://192.168.0.102/api/products
+GET http://host-ip/api/products
      
 (Get a product by ID)    
-GET http://192.168.0.102/api/products/1
+GET http://host-ip/api/products/1
       
 (Create a new product)     
-POST http://192.168.0.102/api/products    
+POST http://host-ip/api/products    
  with JSON body    
   {    
        "name": "coca cola",    
@@ -139,7 +158,7 @@ POST http://192.168.0.102/api/products
 “id” is automatically generated.    
       
 (Update an existing product)    
-PUT http://192.168.0.102/api/products/1    
+PUT http://host-ip/api/products/1    
  with JSON body     
     {     
        "id": 1,     
@@ -148,14 +167,19 @@ PUT http://192.168.0.102/api/products/1
     }     
        
 (Delete a product)    
-DELETE http://192.168.0.102/api/products/1     
+DELETE http://host-ip/api/products/1     
      
     
 ----
 #### How to remove the application.   
-> $ sudo docker-compose down    
-#### How to delete the application directory    
-> $ sudo rm -r directoryname    
-      
+```bssh
+$ sudo docker-compose down    
+```
+
+#### How to delete the application directory 
+```bash   
+$ sudo rm -r directoryname    
+
+```
     
 ----
